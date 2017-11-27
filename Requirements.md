@@ -10,7 +10,7 @@
 * list of newest packages
 * news
 * master keys
-* package surveillance (new packages, broken packages, package dependency networks, ...)
+* package surveillance (new packages, black listed packages, broken packages, package dependency networks, ...)
 * package clearance ("mark as tested")
 * build list mangling (blocking, unblocking, scheduling of packages)
 * mirror list with statistics
